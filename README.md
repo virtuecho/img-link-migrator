@@ -1,3 +1,5 @@
+<img src="assets/app-icon.png" width="96" alt="IMG Link Migrator">
+
 # IMG Link Migrator
 
 [中文说明](README_CN.md)
@@ -10,8 +12,8 @@ Requires macOS 13 or later. Choose the **single-architecture** download for your
 
 | Download | Mac |
 | --- | --- |
-| `IMG-Link-Migrator-1.2.3-arm64.zip` | Apple Silicon: M1 and later |
-| `IMG-Link-Migrator-1.2.3-x86_64.zip` | Intel |
+| `IMG-Link-Migrator-1.2.4-arm64.zip` | Apple Silicon: M1 and later |
+| `IMG-Link-Migrator-1.2.4-x86_64.zip` | Intel |
 
 Unzip and drag `IMG Link Migrator.app` to Applications.
 
